@@ -47,7 +47,7 @@ hash = "eed005c0065002dc860c62bca56b4c640a93ec5c4d27f78d1524ef11741d9517"
 
 [[files]]
 file = "config/ComputerCraft.cfg"
-hash = "47c0c4b57af29cacc9c5d31bb53005d8b2d2ca374b749776d02805b43fe8a13c"
+hash = "2253533a40dfbcd7df9dad6ba902bbd7937fee52520489dcbc134b7cd99f5d36"
 
 [[files]]
 file = "config/EE3.cfg"
@@ -215,6 +215,10 @@ metafile = true
 [[files]]
 file = "config/buildcraft/main.conf"
 hash = "67a0cc3a2effdf62c88c582274320d2d0568006cb9f6918f855e249c205765b2"
+
+[[files]]
+file = "config/cctweaked.cfg"
+hash = "c9143e9c17bc59e377ca4963ede48156c142104b72af2111da957f40f7a6c3e9"
 
 [[files]]
 file = "config/cofh/lexicon.whitelist"
@@ -390,8 +394,9 @@ file = "coremods/RPTweaks.jar"
 hash = "b7eb2e5128c4119f0f4bf15bc87fcd6fd54a074517c28977b8d6b486295843cb"
 
 [[files]]
-file = "coremods/cc-tweaked-1.4.7-1.115.1+pr2189.jar"
-hash = "7e3f43d7346835a1c06ffce15a374883813b626432ceb7f69dfa2d63b4265aaf"
+file = "coremods/cc-tweaked.pw.toml"
+hash = "5605be26ecfc34aea85df5a8260879104fc3c0ed458c455034f0a909006f39b8"
+metafile = true
 
 [[files]]
 file = "coremods/codechickencore.pw.toml"

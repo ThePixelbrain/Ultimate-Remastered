@@ -1,0 +1,8 @@
+name = "cc-tweaked"
+filename = "cc-tweaked-1.4.7-1.115.1-pr2189+ssrf-fix.jar"
+side = "both"
+
+[download]
+url = "https://github.com/ThePixelbrain/CC-Tweaked/releases/download/1.115.1-pr2189%2Bssrf-fix/cc-tweaked-1.4.7-1.115.1-pr2189+ssrf-fix.jar"
+hash-format = "sha256"
+hash = "3011352ffc0cfde3e72238426903562f9c252be32e5fbfee40c8d3e7a064d511"
